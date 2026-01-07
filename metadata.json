@@ -1,0 +1,8 @@
+{
+  "name": "AI Video & Content Studio",
+  "description": "A comprehensive platform for professional promotional videos, AI-driven storytelling, 3D character generation, and narrative assembly using Gemini and Veo 3.1.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
