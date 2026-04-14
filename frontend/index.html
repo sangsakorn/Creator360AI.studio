@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Video Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Clash Display', 'sans-serif'],
+            body: ['Satoshi', 'sans-serif'],
+          },
+          colors: {
+            surface: '#0F1115',
+            'surface-hover': '#1A1D24',
+            primary: '#FF5C00',
+            'primary-hover': '#E05000',
+            accent: '#CCFF00',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Satoshi', sans-serif; background: #050505; }
+    h1, h2, h3, h4, h5, h6, .font-heading { font-family: 'Clash Display', sans-serif; }
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+  </style>
+</head>
+<body class="bg-[#050505] text-white overflow-x-hidden">
+  <div id="root"></div>
+  <script type="module" src="/src/index.tsx"></script>
+</body>
+</html>
