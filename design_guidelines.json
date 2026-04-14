@@ -1,0 +1,95 @@
+{
+  "theme": "dark",
+  "archetype": "Archetype 4: Swiss & High-Contrast (Dark Mode) adapted for Creator Studio",
+  "colors": {
+    "background": "#050505",
+    "surface": "#0F1115",
+    "surface_hover": "#1A1D24",
+    "primary": "#FF5C00",
+    "primary_hover": "#E05000",
+    "secondary": "#CCFF00",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "rgba(255, 255, 255, 0.6)",
+    "border": "rgba(255, 255, 255, 0.08)"
+  },
+  "typography": {
+    "heading_font": "Clash Display",
+    "body_font": "Satoshi",
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl tracking-tight leading-none",
+      "h2": "text-2xl sm:text-3xl tracking-tight",
+      "h3": "text-xl sm:text-2xl",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm tracking-wide"
+    }
+  },
+  "spacing_and_layout": {
+    "container_padding": "p-6 md:p-8 lg:p-12",
+    "grid_pattern": "bento_for_marketing_and_control_room_for_dashboards",
+    "control_room_grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6",
+    "border_radius": "rounded-lg"
+  },
+  "surface_strategies": {
+    "cards": "Flat background (#0F1115), 1px solid border (rgba(255,255,255,0.08)), no default shadow. Hover: border darkens/lightens, slight translate-y.",
+    "header": "Crystal Glassmorphism: bg-black/60, backdrop-blur-xl, border-b border-white/10.",
+    "active_elements": "The 'Tracing Beam' or subtle neon glow drop-shadow-[0_0_8px_rgba(255,92,0,0.4)] for primary active states."
+  },
+  "components": {
+    "buttons": "Shadcn based, high contrast. Primary: bg-[#FF5C00] text-white hover:bg-[#E05000].",
+    "inputs": "bg-transparent border border-white/10 focus:border-[#FF5C00] focus:ring-1 focus:ring-[#FF5C00] text-white",
+    "timeline": "Dense 'Control Room' layout. Use solid blocks of #1A1D24 for timeline tracks, #FF5C00 for current playhead.",
+    "sidebar": "Subtle #0A0A0B to #050505 gradient, border-r border-white/10, icons with Phosphor Icons (duotone)."
+  },
+  "icons": {
+    "library": "@phosphor-icons/react",
+    "style": "duotone for nav, bold for actions",
+    "install_command": "yarn add @phosphor-icons/react"
+  },
+  "animations": {
+    "hover": "transition-all duration-200 ease-in-out",
+    "page_load": "Framer motion staggered fade-in up (y: 20, opacity: 0)",
+    "active_state": "subtle scale-95 on click"
+  },
+  "media": {
+    "images": {
+      "studio_background": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/e7a5ccc2-98b2-4b88-882c-44ed975ceb7a/images/01d39811c4fc1b763111e37f9f56b1fabcfdd4e35f42e41fe32e0140473d94ee.png",
+        "description": "Cinematic dark studio background with abstract 3D floating glass panels. Use for login page, empty states, or hero banners.",
+        "category": "background"
+      },
+      "ai_generation_wave": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/e7a5ccc2-98b2-4b88-882c-44ed975ceb7a/images/9243193cb35becd2b32efd6d2b1b3f286abe026e71b34a6e28765569294ed4c3.png",
+        "description": "Abstract generative AI wave in deep black and vivid orange. Use for AI loading states, Asset Library empty states, or Story Engine banners.",
+        "category": "hero"
+      },
+      "creator_portrait": {
+        "url": "https://images.unsplash.com/photo-1673767297220-6341467cb687?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwyfHxjb250ZW50JTIwY3JlYXRvciUyMHN0dWRpb3xlbnwwfHx8fDE3NzYxNzIxOTh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Woman holding clapper in studio. Use for default user avatar or community creator showcase.",
+        "category": "avatar"
+      },
+      "videography_gear": {
+        "url": "https://images.unsplash.com/photo-1596483941348-cb6d15e0fd60?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHx2aWRlb2dyYXBoZXJ8ZW58MHx8fHwxNzc2MTcyMTk4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Man holding video camera. Use for Smart Lab visual or onboarding tutorial thumbnails.",
+        "category": "thumbnail"
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "Apply Archetype 4 (High-Contrast Dark Mode) strictly. The interface is a complex video editor; it must be completely dark to let the generated video/image content be the hero.",
+    "Replace all generic fonts with 'Clash Display' for Headings and 'Satoshi' for Body. Do not use Inter or generic sans for headings.",
+    "Implement 'Control Room' grid for the 'Narrative Assembly' timeline editor and 'Promo Studio' batch editor. Ensure tight gaps (gap-4) and no jagged bottoms.",
+    "Use Phosphor Icons exclusively. Run 'yarn add @phosphor-icons/react'.",
+    "Replace Shadcn's default gray borders with 'rgba(255, 255, 255, 0.08)' across all cards, dialogs, and tables to ensure the deep obsidian aesthetic.",
+    "For the 5 main modes (Promo Studio, Story Engine, Smart Lab, Asset Library, Narrative Assembly), ensure top-level navigation uses 'Crystal Glassmorphism' to float above any content.",
+    "All interactive elements (buttons, inputs, video timeline clips) MUST include 'data-testid' attributes (e.g., data-testid='generate-story-btn').",
+    "DO NOT use teal or purple gradients. Use the defined Primary color (#FF5C00 Cinematic Orange) for CTAs and focus states, and #CCFF00 (Acid Green) for AI generation success states.",
+    "Add 'hover:bg-[#1A1D24] hover:text-white' to interactive list items or cards.",
+    "Use the 'studio_background' image behind the main app wrapper with a heavy black overlay (bg-black/80) to give a subtle textured studio feel to the otherwise solid background."
+  ]
+}
